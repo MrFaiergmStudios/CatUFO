@@ -1,0 +1,6 @@
+﻿  MrFaiergmCubLevelUp.c
+C:\Users\faier\source\repos\MrFaiergmCubLevelUp\MrFaiergmCubLevelUp\MrFaiergmCubLevelUp.c(4,10): warning C4067: непредвиденные лексемы за директивой препроцессора, требуется newline
+C:\Users\faier\source\repos\MrFaiergmCubLevelUp\MrFaiergmCubLevelUp\MrFaiergmCubLevelUp.c(69,24): warning C4244: +=: преобразование "float" в "int", возможна потеря данных
+C:\Users\faier\source\repos\MrFaiergmCubLevelUp\MrFaiergmCubLevelUp\MrFaiergmCubLevelUp.c(102,2): warning C4550: вычисление выражения дает функцию, в которой отсутствует список аргументов
+C:\Users\faier\source\repos\MrFaiergmCubLevelUp\MrFaiergmCubLevelUp\MrFaiergmCubLevelUp.c(103,1): warning C4716: SDL_main: должна возвращать значение
+  MrFaiergmCubLevelUp.vcxproj -> C:\Users\faier\source\repos\MrFaiergmCubLevelUp\x64\Debug\MrFaiergmCubLevelUp.exe
